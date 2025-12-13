@@ -62,7 +62,7 @@ const callback = async (req, res) => {
 
         const user = await UserModel.findOneAndUpdate(filter, update, options);
 
-        return res.redirect(`http://localhost:5173/roast?userId=${user._id}`);
+        return res.redirect(`https://spotify-roast-frontend.vercel.app/roast?userId=${user._id}`);
 
     } catch (error) {
         const message = error.response && error.response.data ? error.response.data : error.message;
